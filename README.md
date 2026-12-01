@@ -675,6 +675,7 @@
 | Silver I | 1522 | 문자열 교환  | [&nbsp;🔗&nbsp;](C%2B%2B17/%EB%B0%B1%EC%A4%80/Silver/1522.%E2%80%85%EB%AC%B8%EC%9E%90%EC%97%B4%E2%80%85%EA%B5%90%ED%99%98/README.md) | <small>`브루트포스 알고리즘` `슬라이딩 윈도우` </small> |
 | Silver I | 1629 | 곱셈  | [&nbsp;🔗&nbsp;](Python/%EB%B0%B1%EC%A4%80/Silver/1629.%E2%80%85%EA%B3%B1%EC%85%88/README.md) | <small>`분할 정복을 이용한 거듭제곱` `수학` </small> |
 | Silver I | 1697 | 숨바꼭질  | [&nbsp;🔗&nbsp;](%EB%B0%B1%EC%A4%80/Silver/1697.%E2%80%85%EC%88%A8%EB%B0%94%EA%BC%AD%EC%A7%88/README.md) | <small>`너비 우선 탐색` `그래프 이론` `그래프 탐색` </small> |
+| Silver I | 1926 | 그림  | [&nbsp;🔗&nbsp;](C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1926.%E2%80%85%EA%B7%B8%EB%A6%BC/README.md) | <small>`너비 우선 탐색` `깊이 우선 탐색` `플러드 필` `그래프` `그래프 탐색` `+1`</small> |
 | Silver I | 1991 | 트리 순회  | [&nbsp;🔗&nbsp;](C%2B%2B17/%EB%B0%B1%EC%A4%80/Silver/1991.%E2%80%85%ED%8A%B8%EB%A6%AC%E2%80%85%EC%88%9C%ED%9A%8C/README.md) | <small>`재귀` `트리` </small> |
 | Silver I | 2343 | 기타 레슨  | [&nbsp;🔗&nbsp;](C%2B%2B17/%EB%B0%B1%EC%A4%80/Silver/2343.%E2%80%85%EA%B8%B0%ED%83%80%E2%80%85%EB%A0%88%EC%8A%A8/README.md) | <small>`이분 탐색` `매개 변수 탐색` </small> |
 | Silver I | 2468 | 안전 영역  | [&nbsp;🔗&nbsp;](%EB%B0%B1%EC%A4%80/Silver/2468.%E2%80%85%EC%95%88%EC%A0%84%E2%80%85%EC%98%81%EC%97%AD/README.md) | <small>`너비 우선 탐색` `브루트포스 알고리즘` `깊이 우선 탐색` `그래프 이론` `+1`</small> |
