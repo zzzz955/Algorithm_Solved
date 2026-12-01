@@ -237,6 +237,7 @@
 | Gold II | 14907 | 프로젝트 스케줄링  | [&nbsp;🔗&nbsp;](C%2B%2B17/%EB%B0%B1%EC%A4%80/Gold/14907.%E2%80%85%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%E2%80%85%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81/README.md) | <small>`다이나믹 프로그래밍` `그래프 이론` `그래프 탐색` `깊이 우선 탐색` `+2`</small> |
 | Gold II | 15559 | 내 선물을 받아줘  | [&nbsp;🔗&nbsp;](C%2B%2B17/%EB%B0%B1%EC%A4%80/Gold/15559.%E2%80%85%EB%82%B4%E2%80%85%EC%84%A0%EB%AC%BC%EC%9D%84%E2%80%85%EB%B0%9B%EC%95%84%EC%A4%98/README.md) | <small>`자료 구조` `깊이 우선 탐색` `분리 집합` `그래프 이론` `그래프 탐색` </small> |
 | Gold II | 16227 | 의약품 수송  | [&nbsp;🔗&nbsp;](C%2B%2B17/%EB%B0%B1%EC%A4%80/Gold/16227.%E2%80%85%EC%9D%98%EC%95%BD%ED%92%88%E2%80%85%EC%88%98%EC%86%A1/README.md) | <small>`데이크스트라` `그래프 이론` `최단 경로` </small> |
+| Gold II | 16681 | 등산  | [&nbsp;🔗&nbsp;](C%2B%2B/%EB%B0%B1%EC%A4%80/Gold/16681.%E2%80%85%EB%93%B1%EC%82%B0/README.md) | <small>`데이크스트라` `그래프` `최단 경로` </small> |
 | Gold II | 16920 | 확장 게임  | [&nbsp;🔗&nbsp;](C%2B%2B17/%EB%B0%B1%EC%A4%80/Gold/16920.%E2%80%85%ED%99%95%EC%9E%A5%E2%80%85%EA%B2%8C%EC%9E%84/README.md) | <small>`너비 우선 탐색` `그래프 이론` `그래프 탐색` `구현` </small> |
 | Gold II | 16946 | 벽 부수고 이동하기 4  | [&nbsp;🔗&nbsp;](C%2B%2B17/%EB%B0%B1%EC%A4%80/Gold/16946.%E2%80%85%EB%B2%BD%E2%80%85%EB%B6%80%EC%88%98%EA%B3%A0%E2%80%85%EC%9D%B4%EB%8F%99%ED%95%98%EA%B8%B0%E2%80%854/README.md) | <small>`너비 우선 탐색` `깊이 우선 탐색` `그래프 이론` `그래프 탐색` </small> |
 | Gold II | 17136 | 색종이 붙이기  | [&nbsp;🔗&nbsp;](C%2B%2B17/%EB%B0%B1%EC%A4%80/Gold/17136.%E2%80%85%EC%83%89%EC%A2%85%EC%9D%B4%E2%80%85%EB%B6%99%EC%9D%B4%EA%B8%B0/README.md) | <small>`백트래킹` `브루트포스 알고리즘` </small> |
